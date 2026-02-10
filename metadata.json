@@ -1,0 +1,7 @@
+{
+  "name": "Magic Storybook",
+  "description": "An interactive AI storybook for kids that generates stories, illustrations, and narration on the fly.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
